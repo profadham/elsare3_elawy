@@ -1,0 +1,9 @@
+* text=auto
+*.cmd text eol=crlf
+*.sln text eol=crlf
+*.lib binary
+*.zip binary
+*.mp4 binary
+dependencies/** linguist-vendored
+src/glad.c linguist-vendored
+stb_image.h linguist-vendored
